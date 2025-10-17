@@ -1,0 +1,14 @@
+===== Library Borrow Receipt =====
+Date Issued: 2025-10-06
+-----------------------------------
+Borrower: Jeff
+Contact: 1234567897
+Book Title: Bunny Girl Senpai
+Barcode: 45678
+Borrow Date: 2025-10-06
+Return Date: 2025-10-09
+-----------------------------------
+Note: ?10/day penalty applies after the due date.
+Thank you for borrowing!
+===================================
+

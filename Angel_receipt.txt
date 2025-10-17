@@ -1,0 +1,28 @@
+===== Library Borrow Receipt =====
+Date Issued: 2025-10-05
+-----------------------------------
+Borrower: Angel
+Contact: 1234567899
+Book Title: Your Name
+Barcode: 23456
+Borrow Date: 2025-10-05
+Return Date: 2025-10-06
+-----------------------------------
+Note: ?10/day penalty applies after the due date.
+Thank you for borrowing!
+===================================
+
+===== Library Borrow Receipt =====
+Date Issued: 2025-10-05
+-----------------------------------
+Borrower: Angel
+Contact: 1234567899
+Book Title: How to Raise a Boring Girlfriend
+Barcode: 12345
+Borrow Date: 2025-10-05
+Return Date: 2025-10-04
+-----------------------------------
+Note: ?10/day penalty applies after the due date.
+Thank you for borrowing!
+===================================
+
